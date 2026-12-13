@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://ohaxy6.github.io/shishur-khabar/sitemap.xml

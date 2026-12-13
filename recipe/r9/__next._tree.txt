@@ -1,0 +1,9 @@
+:HL["/shishur-khabar/_next/static/chunks/1nrajc98f86z7.css","style"]
+:HL["/shishur-khabar/_next/static/media/NotoSansBengali_Bold-s.p.0althd4exje3r.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/shishur-khabar/_next/static/media/NotoSansBengali_ExtraBold-s.p.2726t9ho93t00.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/shishur-khabar/_next/static/media/NotoSansBengali_Regular-s.p.1hi5j7457e05w.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/shishur-khabar/_next/static/media/NotoSansBengali_SemiBold-s.p.0wq4fkg4ocyic.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"r9","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"recipe","h":64,"c":"$Q2"}]]
+0:{"b":"q6goUuHazcY0z6NYuVe7b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

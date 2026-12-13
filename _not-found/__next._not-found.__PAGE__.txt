@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/shishur-khabar/_next/static/chunks/3m1ey3ae31zl2.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-2xl px-4 py-20 text-center","children":[["$","div",null,{"className":"flex justify-center","children":["$","svg",null,{"width":140,"height":140,"viewBox":"0 0 100 100","aria-hidden":"true","children":[["$","circle",null,{"cx":"50","cy":"50","r":"47","fill":"#1E8A6E","opacity":"0.14"}],false,false,false,[["$","path",null,{"d":"M34 36 L62 36 L48 86Z","fill":"#FF8A3D"}],["$","path",null,{"d":"M48 36 Q36 14 28 18 Q40 30 48 36Z","fill":"#1E8A6E"}],["$","path",null,{"d":"M48 36 Q48 12 58 10 Q56 28 48 36Z","fill":"#3FBF9B"}],["$","path",null,{"d":"M48 36 Q62 16 70 20 Q58 32 48 36Z","fill":"#1E8A6E"}]],false]}]}],["$","h1",null,{"className":"mt-6 text-4xl font-extrabold","children":"পেজটি পাওয়া যায়নি"}],["$","p",null,{"className":"mt-3 text-[#8a6a5f]","children":"হয়তো লিংকটি বদলে গেছে। হোম পেজ থেকে আবার শুরু করুন।"}],["$","$La",null,{"href":"/","className":"mt-7 inline-block rounded-full bg-[#F0623A] px-6 py-3 font-bold text-white shadow-lg","children":"হোমে যান"}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"শিশুর খাবার — বয়স অনুযায়ী খাবারের রুটিন ও রেসিপি বাংলায়"}],["$","meta","1",{"name":"description","content":"৬ মাস থেকে ৫ বছর বয়সী শিশুর বয়স অনুযায়ী দৈনিক খাবারের রুটিন, খাবারের পরিমাণ, 30টি ঘরোয়া রেসিপি, এড়িয়ে চলার খাবার ও যত্নের টিপস বাংলায়।"}],["$","meta","2",{"name":"keywords","content":"শিশুর খাবার,বাচ্চার খাবারের রুটিন,৬ মাসের বাচ্চার খাবার,শিশুর খাবারের তালিকা,পরিপূরক খাবার,বাচ্চার খিচুড়ি রেসিপি,baby food chart bangla,shishur khabar routine"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://ohaxy6.github.io/shishur-khabar/"}],["$","meta","5",{"property":"og:title","content":"শিশুর খাবার — বয়স অনুযায়ী খাবারের রুটিন"}],["$","meta","6",{"property":"og:description","content":"৬ মাস–৫ বছর শিশুর দৈনিক রুটিন, পরিমাণ ও ঘরোয়া রেসিপি বাংলায়।"}],["$","meta","7",{"property":"og:url","content":"https://ohaxy6.github.io/shishur-khabar/"}],["$","meta","8",{"property":"og:site_name","content":"শিশুর খাবার"}],["$","meta","9",{"property":"og:locale","content":"bn_BD"}],["$","meta","10",{"property":"og:image","content":"https://ohaxy6.github.io/shishur-khabar/og-image.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"শিশুর খাবার — বয়স অনুযায়ী খাবারের রুটিন"}],["$","meta","16",{"name":"twitter:description","content":"৬ মাস–৫ বছর শিশুর দৈনিক রুটিন, পরিমাণ ও ঘরোয়া রেসিপি বাংলায়।"}],["$","meta","17",{"name":"twitter:image","content":"https://ohaxy6.github.io/shishur-khabar/og-image.png"}],["$","link","18",{"rel":"icon","href":"/shishur-khabar/favicon.png"}],["$","$L13","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"q6goUuHazcY0z6NYuVe7b"}
+d:null
+15:true
+8:300
+8:C
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
