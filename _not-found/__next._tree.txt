@@ -1,4 +1,4 @@
-:HL["/shishur-khabar/_next/static/chunks/1nrajc98f86z7.css","style"]
+:HL["/shishur-khabar/_next/static/chunks/0f4e8e41vk2_f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"q6goUuHazcY0z6NYuVe7b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"pTBr6BhZYY5GcGK_s_wY8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
